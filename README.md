@@ -1,4 +1,6 @@
+Proyecto probado desde GitHub web
 # Máquina de Café — Proyecto TDD
+
 
 Implementación en Java del ejercicio de TDD "Máquina de Café", basada en la historia de usuario,
 el diagrama de secuencia y el diagrama de clases del documento original, más un pipeline de
